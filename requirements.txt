@@ -1,0 +1,4 @@
+torch>=2.1
+torchdiffeq>=0.2.4
+numpy>=1.23
+matplotlib>=3.7
